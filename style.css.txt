@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoDecisão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌿 EcoDecisão</h1>
+<p>Guia interativo sobre racismo ambiental</p>
+
+<button onclick="mostrar('enchente')">Enchente</button>
+<button onclick="mostrar('poluicao')">Poluição do ar</button>
+<button onclick="mostrar('lixo')">Lixo</button>
+
+<div id="resultado"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

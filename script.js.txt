@@ -1,0 +1,49 @@
+function mostrar(tipo) {
+    let texto = "";
+
+    if (tipo === "enchente") {
+        texto = `
+        🌊 ENCHENTE
+
+        ✔ O que fazer antes:
+        - Guardar documentos em local seguro
+        - Carregar celular
+        - Separar itens importantes
+
+        ⚠ Durante:
+        - Não andar em áreas alagadas
+        - Evitar contato com água suja
+
+        🧠 Racismo ambiental:
+        Comunidades periféricas sofrem mais com enchentes por falta de infraestrutura.
+        `;
+    }
+
+    if (tipo === "poluicao") {
+        texto = `
+        🏭 POLUIÇÃO DO AR
+
+        ✔ O que fazer:
+        - Evitar atividades ao ar livre em dias críticos
+        - Usar máscara se necessário
+
+        🧠 Racismo ambiental:
+        Áreas periféricas costumam ficar mais próximas de indústrias poluentes.
+        `;
+    }
+
+    if (tipo === "lixo") {
+        texto = `
+        🗑 LIXO
+
+        ✔ O que fazer:
+        - Separar resíduos quando possível
+        - Evitar acúmulo próximo de casas
+
+        🧠 Racismo ambiental:
+        Falta de coleta adequada afeta mais regiões vulneráveis.
+        `;
+    }
+
+    document.getElementById("resultado").innerText = texto;
+}
